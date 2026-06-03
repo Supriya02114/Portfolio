@@ -1,0 +1,1313 @@
+ *{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+   font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container{
+    min-height:770px;
+    width:100%;
+    background-color: black;
+    animation-direction: scroll0;
+}
+.home{
+    width:100%;
+    min-height:770px;
+    display: flex;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+.nav{
+    width:90%;
+    min-height:80px;
+    padding:20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+    /* border: 2px solid white; */
+    border-radius: 20px;
+    background-color: grey;
+    opacity: 0.5;
+    position:absolute;
+    top:10px;
+}
+.inp1{
+    display: none;
+}
+.sidediv{
+    width:40%;
+    word-spacing: 20px;
+    font-size: 19px;
+    text-align: center;
+    color:white;
+    /* transition-duration:2s; */
+}
+.head{
+    font-size: 70px;
+}
+.head1{
+    font-size: 35px;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+.about{
+    width:100%;
+    min-height:770px;
+    color:white;
+    /* text-align: center; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:20px;
+    position: relative;
+    flex-direction: column;
+    transition-duration: 2s;
+    /* animation-duration: 1s all; */
+    overflow: hidden;
+    animation: first 5s linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+    
+}
+
+@keyframes first{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.skill{
+    width:100%;
+    min-height:770px;
+    display: flex;
+    color:white;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    animation: first 5s linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+}
+.project{
+    width:100%;
+    min-height:770px;
+    display: flex;
+    color:white;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    background-color: black;
+    animation: first 5s linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+
+}
+@keyframes first{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.education{
+    width:100%;
+    min-height:770px;
+    display: flex;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    background-color: black;
+    animation: first 5s linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+}
+.contact{
+    width:100%;
+    min-height:770px;
+    display: flex;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    background-color: black;
+    gap:30px;
+     animation: first 5s linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+}
+.cen{
+    width:90%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.content{
+    width:35%;
+}
+.a1{
+    color:white;
+}
+.h1{
+    color:white;
+}
+.p1{
+    color:white;
+}
+.c1{
+    color:white;
+}
+.e1{
+    color:white;
+}
+.s1{
+    color:white;
+}
+.icons{
+    width:40px;
+    min-height:100px;
+    position: absolute;
+    top:40%;
+    left:20px;
+    font-size: 24px;
+    line-height: 40px;
+}
+.para{
+    width:400px;
+    font-size: 18px;
+}
+.image1{
+    width:350px;
+    height:400px;
+}
+.image2{
+    width:300px;
+    height:300px;
+     animation-name: c1;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    /* animation-delay: 2s;  */
+}
+ @keyframes c1{
+   100%{
+    transform: rotate(360deg);
+   }
+} 
+.content2{
+    width:100%;
+    min-height:350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:45px;
+}
+.me{
+    width:35%;
+    min-height: 200px;
+}
+
+.head3{
+    text-decoration:underline;
+    font-size: 32px;
+    margin-top:10px;
+    margin-bottom:40px;
+}
+.para2{
+    line-height: 35px;
+    font-size: 21px;
+}
+.button1{
+    border:1px solid white;
+    padding:5px;
+    color:white;
+    border-radius: 10px;
+    margin-top:15px;
+    width:25%;
+    background-color: black;
+}
+input:checked~.sidediv{
+    left:0px;
+}
+label{
+    display: none;
+}
+.name{
+    width:90px;
+    overflow: hidden;
+}
+.name span{
+    display: inline-block;
+    transform: translateX(30px);
+    opacity: 0;
+    animation: name1 2s ease;
+}
+.name span:nth-child(1){
+    animation-delay: 0s;
+}
+.name span:nth-child(2){
+    animation-delay: 0.2s;
+}
+.name span:nth-child(3){
+    animation-delay: 0.4s;
+}
+.name span:nth-child(4){
+    animation-delay: 0.6s;
+}
+.name span:nth-child(5){
+    animation-delay: 0.8s;
+}
+.name span:nth-child(6){
+    animation-delay: 1s;
+}
+.name span:nth-child(7){
+    animation-delay: 1.2s;
+}
+@keyframes  name1{
+    0%{
+        opacity: 0;
+    transform: translatex(20px);
+    }
+   100%{
+    opacity: 1;
+    transform: translatex(0px);
+   }
+}
+.skills1{
+    width:80%;
+    display: flex;
+    min-height:200px;
+    gap:50px;
+    margin-top: 15px; 
+}
+.btn1{
+    width:38%;
+    background-color: #304098;
+    padding:5px;
+    border:1px solid white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom:30px;
+}
+.btn3{
+    width:58%;
+    background-color: #304098;
+    padding:5px;
+    border:1px solid white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom:30px;
+}
+.sk1:hover .btn1{
+    background-image: linear-gradient(purple 10%, violet);
+    box-shadow: 1px 1px 4px 2px plum;
+}
+.sk2:hover .btn1{
+    background-image: linear-gradient(purple 10%, violet);
+    box-shadow: 1px 1px 4px 2px plum;
+}
+.sk3:hover .btn3{
+    background-image: linear-gradient(purple 10%, violet);
+    box-shadow: 1px 1px 4px 2px plum;
+}
+.sk4:hover .btn3{
+    background-image: linear-gradient(purple 10%, violet);
+    box-shadow: 1px 1px 4px 2px plum;
+}
+.sk1:hover{
+    transform: translatey(-20px);
+}
+.sk2:hover{
+    transform: translatey(-20px);
+}
+.sk3:hover{
+    transform: translatey(-20px);
+}
+.sk4:hover{
+    transform: translatey(-20px);
+}
+.planet{
+    width:20px;
+    height:18px;
+}
+.plan1{
+    margin-left:5px;
+    font-size: 20px;
+    
+}
+.num1{
+    font-size: 85px;
+}
+.sk1{
+    width:300px;
+    min-height:300px;
+    border:2px solid white;
+    padding:10px;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    color: white; 
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.sk2{
+    width:300px;
+    min-height:300px;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border:2px solid white;
+    color: white; 
+    padding:10px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.sk3{
+    width:300px;
+    min-height:300px;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    color: white; 
+    padding:10px;
+    border:2px solid white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.sk4{
+    width:300px;
+    min-height:300px;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    color: white; 
+    padding:10px;
+    border:2px solid white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.logo1{
+    height:80px;
+    width:80px;
+}
+.number{
+    position: absolute;
+    left:-24px;
+    font-size: 50px;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:45px;
+    height:100px;
+}
+.shade{
+    width:23%;
+    background-color: gray;
+    height: 50px;
+    position: absolute;
+    top:0px;
+    right:0px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 230px;
+}
+.head4{
+    margin-top: 15px;
+}
+.head4:hover{
+    border-radius: 10px;
+    width:50%;
+    background-color: darkcyan;
+    box-shadow: 1px 1px 6px 5px rgb(136, 227, 227);
+    text-align: center;
+}
+.head10{
+    margin-top: 15px;
+}
+.head10:hover{
+    border-radius: 10px;
+    width:60%;
+    background-color: darkcyan;
+    box-shadow: 1px 1px 6px 5px rgb(136, 227, 227);
+    text-align: center;
+}
+.para3{
+    margin-top: 10px;
+    text-align: center;
+}
+.pro1{
+    width:80%;
+    min-height:200px;
+    display: flex;
+    gap:30px;
+    padding:10px;
+    margin-top:20px;
+}
+.pro2{
+    width:80%;
+    min-height:200px;
+    display: flex;
+    gap:30px;
+    padding:10px;
+    margin-top:20px;
+}
+.pcontent{
+    width:65%;
+    display: flex;
+    font-size: 18px;
+    flex-direction: column;
+}
+.project1{
+    width:35%;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.project2{
+    width:35%;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.probox1{
+    width:300px;
+    height:200px;
+    background-color: #2C7CB2;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    position: absolute;
+}
+.probox2{
+    width:300px;
+    height:200px;
+    background-color: black;
+    border-radius: 20px;
+    position: absolute;
+    top:10px;
+    background-image: url(./assets/gobal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    display:flex;
+}
+.but1{
+    width:15%;
+    padding:10px;
+    border:none;
+    background-color: white;
+    margin-top:10px;
+    border-radius: 10px;
+}
+.probox3{
+    width:300px;
+    height:200px;
+    background-color: #2C7CB2;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    position: absolute;
+}
+.probox4{
+    width:300px;
+    height:200px;
+    background-color: black;
+    border-radius: 20px;
+    position: absolute;
+    top:10px;
+    background-image: url(./assets/gobal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    display:flex;
+}
+ .project1:hover .probox1{
+    transform: translateY(-90px);
+ }
+  .project1:hover .probox2{
+    transform: translateY(90px);
+ }
+  .project2:hover .probox3{
+    transform: translateY(-90px);
+ }
+   .project2:hover .probox4{
+    transform: translateY(90px);
+ }
+.head5{
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+.circle{
+    width:70%;
+    min-height: 100px;
+    display: flex;
+    gap:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image6{
+    width:300px;
+    height:300px;
+}
+.image7{
+    width:20px;
+    height:390px;
+}
+.study{
+    width:50%;
+    display: flex;
+    gap:20px;
+}
+.edu{
+    width:70%;
+    min-height:200px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:30px;
+}
+.sd1{
+    width:90%;
+    min-height:70px;
+    padding:10px;
+    border-radius:10px;
+    border:2px solid white;
+}
+.social{
+    width:70%;
+    min-height:100px;
+    display: flex;
+}
+.social1{
+    width:30%;
+    min-height:200px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+}
+.social2{
+    width:50%;
+    min-height:100px;
+    padding:10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.image10{
+    width:250px;
+    height:300px;
+}
+.icon8{
+    font-size: 25px;
+    background-color:  white;
+    border-radius: 50%;
+    padding:3px;
+     height:30px;
+     width:30px;
+     color: black;
+}
+.para5{
+    font-size: 22px;
+}
+.para9{
+    word-spacing: 15px;
+    text-align: center;
+    margin-top:15px;
+}
+.inp2{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    margin-top:10px;
+    background-color: black;
+    border:2px solid white;
+    color:white;
+}
+.inp3{
+    width:100%;
+    min-height:120px;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    margin-top:10px;
+    background-color: black;
+    border:2px solid white;
+     color:white;
+}
+.button2{
+    border:none;
+    border-radius: 10px;
+    padding:10px;
+    background-color: white;
+    margin-top:10px;
+    width:15%;
+}
+.info1{
+    width:100%;
+}
+.linked{
+    width:150px;
+    height: 150px;
+}
+.edumark{
+    width:80%;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+.mk1{
+    width:220px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.mk2{
+    width:220px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.mk3{
+    width:200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.circle1{
+    border-radius: 50%;
+    border:15px solid white;
+    height:150px;
+    width:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.circle2{
+    border-radius: 50%;
+    border:15px solid white;
+    height:150px;
+    width:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.circle3{
+    border-radius: 50%;
+    border:15px solid white;
+    height:150px;
+    width:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.box1{
+    width:45px;
+    height: 45px;
+    position: absolute;
+    right:-12px;
+    top:-20px;
+    background-color: black;
+}
+.box2{
+    width:60px;
+    height: 50px;
+    position: absolute;
+    right:-12px;
+    top:-15px;
+    background-color: black;
+}
+.box3{
+    width:85px;
+    height: 90px;
+    position: absolute;
+    right:-55px;
+    top:-35px;
+    background-color:black;
+}
+.marks{
+    margin-top:20px;
+}
+.contact1{
+    width:90%;
+    min-height:200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+.contact2{
+    width:80%;
+    min-height:200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+.cir1{
+    width:200px;
+    height:200px;
+}
+.cir2{
+    width:200px;
+    height:200px;
+}
+.cir3{
+    width:200px;
+    height:200px;
+}
+.cir4{
+    width:200px;
+    height:200px;
+}
+.cir5{
+    width:200px;
+    height:200px;
+}
+.cir6{
+    width:200px;
+    height:200px;
+}
+.round1{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#A0B22C);
+}
+.roundin1{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#687132,#C7EF16);
+}
+.round2{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#2C7CB2);
+}
+.roundin2{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#306B98,#3CABEF);
+}
+.round3{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#892793);
+}
+.roundin3{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#AF30BB,#BF3B95);
+}
+.round4{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#25D3C8);
+}
+.roundin4{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#76B7B8,#338A77);
+}
+.round5{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#409327);
+}
+.roundin5{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#398E4E,#31E23F);
+}
+.round6{
+    height:190px;
+    width:190px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#000000 60%,#3678C5);
+}
+.roundin6{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom,#090909 50%,#304098,#3CABEF);
+}
+.hand1{
+    width:60px;
+    height: 20px;
+    margin-top:10px;
+}
+.ic1{
+    height:35px;
+    width:35px;
+    animation-name: hand1;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes hand1 {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translatey(-10px);
+    }
+    100%{
+        transform: translatey(0px);
+    }
+}
+
+.abimage{
+    width:30%;
+    min-height:400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+.boximage1{
+    width:100px;
+    width:100px;
+    position: absolute;
+    top:0px;
+    left:0px;
+}
+.boximage2{
+    width:100px;
+    width:100px;
+    position: absolute;
+    bottom:0px;
+    right:0px;
+}
+@media only screen and (min-width:300px) and (max-width:600px){
+    .home{
+        flex-direction: column;
+        width:100%;
+    }
+    .sidediv{
+        display: none;
+    }
+    .cen{
+        flex-direction: column;
+    }
+    .content{
+        width:100%;
+        text-align: center;
+    }
+    .icons{
+        top:750px;
+        left:35%;
+        display: flex;
+    }
+    .head{
+        font-size: 40px;
+        margin-top:55px;
+    }
+    .head1{
+        font-size: 30px;
+        margin-top:10px;
+    }
+    .para{
+        width:100%;
+    }
+    .image1{
+        width:100%;
+        margin-top:25px;
+    }
+    .content2{
+        flex-direction: column;
+    }
+    .image2{
+        margin-top:20px;
+        /* width:250px;
+        height:200px; */
+    }
+    .abimage{
+        width:100%;
+    }
+    .boximage2{
+         bottom:-40px;
+    }
+    .me{
+        width:100%;
+    }
+    .button1{
+        width:40%;
+    }
+    .sidediv{
+        background-color:grey;
+        position: fixed;
+        left: 100%;
+        width:85%;
+        top:75px;
+        height:45vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        line-height:50px;
+        margin-left:17px;
+    }
+    label{
+        display: block;
+    }  
+    .skills1{
+        flex-direction: column;
+        gap: 50px;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    } 
+    .pro1{
+        flex-direction: column;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .pro2{
+        flex-direction: column;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .pcontent{
+        width:100%;
+    }
+    .image4{
+    width:300px;
+    height: 250px;
+    }
+    .circle{
+        flex-direction: column;
+    }
+    .para9{
+        display: flex;
+    }
+    .icon8{
+        margin-right:10px;
+    }
+    .inp2{
+        width:100%;
+    }
+    .edumark{
+        flex-direction: column;
+    }
+    .contact{
+        padding:20px;
+    }
+    .contact1{
+        flex-direction: column;
+        width:100%;
+    }
+    .contact2{
+        flex-direction: column;
+    }
+    .cir1{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .cir2{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .cir3{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .cir4{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .cir5{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .cir6{
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .but1{
+        width:40%;
+    }
+
+
+}
+@media only screen and (min-width:600px) and (max-width:900px){
+    .home{
+        flex-direction: column;
+        width:100%;
+    }
+    .sidediv{
+        display: none;
+    }
+    .cen{
+        flex-direction: column;
+        /* text-align: center; */
+    }
+    .content{
+        width:100%;
+        text-align: center;
+    }
+    .project{
+        padding:10px;
+    }
+    .icons{
+        top:730px;
+        left:40%;
+        display: flex;
+    }
+    .head{
+        font-size: 40px;
+        margin-top:55px;
+    }
+    .head1{
+        font-size: 30px;
+        margin-top:10px;
+    }
+    .para{
+        width:100%;
+    }
+    .image1{
+        width:55%;
+        margin-top:25px;
+    }
+    .content2{
+        flex-direction: column;
+    }
+    .image2{
+        margin-top:20px;
+        width:70%;
+    }
+    .abimage{
+        width:70%;
+    }
+    .me{
+        width:90%;
+    }
+    .button1{
+        width:35%;
+    }
+    .sidediv{
+        background-color:grey;
+        position: fixed;
+        left: 100%;
+        width:45%;
+        top:75px;
+        height:45vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        line-height:50px;
+        margin-left:17px;
+    }
+    label{
+        display: block;
+    }  
+    .skills1{
+        flex-wrap: wrap;
+        gap: 50px;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    } 
+    .pro1{
+        flex-direction: column;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .pro2{
+        flex-direction: column;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .pcontent{
+        width:100%;
+    }
+    .image4{
+    width:500px;
+    height: 300px;
+    }
+    .para9{
+        display: flex;
+    }
+    .icon8{
+        margin-right:10px;
+    }
+    .social2{
+        width:100%;
+    }
+    .inp2{
+        width:100%;
+    }
+    .edumark{
+        flex-wrap: wrap;
+    }
+    .contact1{
+        flex-wrap:wrap;
+    }
+    .contact2{
+        flex-wrap:wrap;
+    }
+    .probox1{
+        width:500px;
+    }
+    .probox2{
+        width:500px;
+    }
+    .probox3{
+        width:500px;
+    }
+    .probox4{
+        width:500px;
+    }
+    .but1{
+        width:22%;
+    }
+
+}
+@media only screen and (min-width:900px) and (max-width:1200px){
+    .abimage{
+        width:40%;
+    }
+    .button1{
+        width:40%;
+    }
+    .sidediv{
+        width:50%;
+    }
+    .content{
+        width:40%;
+    }
+    .but1{
+        width:22%;
+    }
+    .project1{
+        width:40%;
+    }
+    .project2{
+        width:40%;
+    }
+    .skills1{
+        width:95%;
+    }
+    .btn3{
+        width:65%;
+    }
+}
